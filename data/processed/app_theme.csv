@@ -1,0 +1,151 @@
+app_name,theme,mentions,pct_of_app_reviews,avg_rating_mentioned,app_avg_rating
+CapCut,Bugs and crashes,468,46.9,2.87,3.27
+CapCut,"Slow, loading and connectivity",236,23.6,2.97,3.27
+CapCut,Updates and redesigns,163,16.3,2.83,3.27
+CapCut,Missing or removed features,149,14.9,3.29,3.27
+CapCut,Ads and paywalls,80,8.0,3.42,3.27
+CapCut,Design and usability,55,5.5,3.85,3.27
+CapCut,Login and account,25,2.5,2.84,3.27
+CapCut,"Support, money and scams",19,1.9,2.58,3.27
+CapCut,Unwanted or forced features,12,1.2,3.08,3.27
+CapCut,"Privacy, spam and safety",8,0.8,3.13,3.27
+Cash App,"Support, money and scams",518,51.8,2.08,2.36
+Cash App,Login and account,376,37.6,2.05,2.36
+Cash App,Bugs and crashes,312,31.2,2.16,2.36
+Cash App,Updates and redesigns,187,18.7,2.39,2.36
+Cash App,Missing or removed features,127,12.7,2.28,2.36
+Cash App,"Slow, loading and connectivity",82,8.2,2.22,2.36
+Cash App,Ads and paywalls,57,5.7,2.54,2.36
+Cash App,"Privacy, spam and safety",26,2.6,2.27,2.36
+Cash App,Design and usability,25,2.5,3.24,2.36
+Cash App,Unwanted or forced features,9,0.9,2.0,2.36
+Facebook,Bugs and crashes,388,39.0,1.4,1.46
+Facebook,Updates and redesigns,259,26.0,1.52,1.46
+Facebook,Ads and paywalls,245,24.6,1.19,1.46
+Facebook,Login and account,201,20.2,1.26,1.46
+Facebook,Missing or removed features,193,19.4,1.4,1.46
+Facebook,"Slow, loading and connectivity",112,11.2,1.38,1.46
+Facebook,Design and usability,84,8.4,1.48,1.46
+Facebook,"Support, money and scams",80,8.0,1.27,1.46
+Facebook,"Privacy, spam and safety",75,7.5,1.32,1.46
+Facebook,Unwanted or forced features,29,2.9,1.14,1.46
+Facebook Messenger,Bugs and crashes,568,56.9,1.52,1.62
+Facebook Messenger,Updates and redesigns,315,31.6,1.59,1.62
+Facebook Messenger,"Slow, loading and connectivity",248,24.8,1.42,1.62
+Facebook Messenger,Missing or removed features,193,19.3,1.78,1.62
+Facebook Messenger,Login and account,73,7.3,1.86,1.62
+Facebook Messenger,Design and usability,28,2.8,2.04,1.62
+Facebook Messenger,"Privacy, spam and safety",26,2.6,1.85,1.62
+Facebook Messenger,"Support, money and scams",19,1.9,1.68,1.62
+Facebook Messenger,Unwanted or forced features,19,1.9,1.47,1.62
+Facebook Messenger,Ads and paywalls,14,1.4,2.71,1.62
+HBO Now,Bugs and crashes,441,44.1,1.55,1.64
+HBO Now,"Slow, loading and connectivity",416,41.6,1.57,1.64
+HBO Now,Updates and redesigns,240,24.0,1.65,1.64
+HBO Now,Ads and paywalls,173,17.3,1.38,1.64
+HBO Now,Missing or removed features,137,13.7,1.68,1.64
+HBO Now,Login and account,82,8.2,1.41,1.64
+HBO Now,Design and usability,64,6.4,1.75,1.64
+HBO Now,"Support, money and scams",51,5.1,1.47,1.64
+HBO Now,Unwanted or forced features,26,2.6,1.5,1.64
+HBO Now,"Privacy, spam and safety",4,0.4,1.25,1.64
+Instagram,Bugs and crashes,518,51.8,1.75,1.88
+Instagram,Updates and redesigns,317,31.7,1.8,1.88
+Instagram,Missing or removed features,237,23.7,1.76,1.88
+Instagram,Login and account,206,20.6,1.82,1.88
+Instagram,"Slow, loading and connectivity",125,12.5,1.62,1.88
+Instagram,Design and usability,92,9.2,1.91,1.88
+Instagram,Ads and paywalls,65,6.5,1.63,1.88
+Instagram,"Support, money and scams",44,4.4,1.52,1.88
+Instagram,"Privacy, spam and safety",29,2.9,1.66,1.88
+Instagram,Unwanted or forced features,16,1.6,1.63,1.88
+Roblox,Bugs and crashes,598,59.8,3.8,3.95
+Roblox,"Slow, loading and connectivity",362,36.2,3.8,3.95
+Roblox,Updates and redesigns,139,13.9,3.72,3.95
+Roblox,Missing or removed features,118,11.8,3.82,3.95
+Roblox,Login and account,114,11.4,3.71,3.95
+Roblox,Ads and paywalls,37,3.7,4.22,3.95
+Roblox,"Privacy, spam and safety",36,3.6,3.69,3.95
+Roblox,"Support, money and scams",30,3.0,4.1,3.95
+Roblox,Design and usability,30,3.0,3.7,3.95
+Roblox,Unwanted or forced features,11,1.1,3.36,3.95
+Snapchat,Missing or removed features,416,41.6,1.69,1.83
+Snapchat,Bugs and crashes,294,29.4,1.99,1.83
+Snapchat,Updates and redesigns,283,28.3,1.8,1.83
+Snapchat,Unwanted or forced features,244,24.4,1.36,1.83
+Snapchat,Ads and paywalls,226,22.6,1.48,1.83
+Snapchat,"Privacy, spam and safety",145,14.5,1.49,1.83
+Snapchat,"Slow, loading and connectivity",139,13.9,1.88,1.83
+Snapchat,Login and account,81,8.1,1.73,1.83
+Snapchat,Design and usability,40,4.0,1.65,1.83
+Snapchat,"Support, money and scams",30,3.0,1.33,1.83
+Spotify,Updates and redesigns,394,39.4,1.85,2.17
+Spotify,Ads and paywalls,382,38.2,2.14,2.17
+Spotify,Missing or removed features,308,30.8,2.0,2.17
+Spotify,Bugs and crashes,259,25.9,1.95,2.17
+Spotify,Design and usability,231,23.1,2.0,2.17
+Spotify,"Slow, loading and connectivity",124,12.4,1.85,2.17
+Spotify,Unwanted or forced features,68,6.8,1.74,2.17
+Spotify,"Support, money and scams",34,3.4,1.56,2.17
+Spotify,Login and account,34,3.4,2.06,2.17
+Spotify,"Privacy, spam and safety",6,0.6,2.0,2.17
+Subway Surfers,Ads and paywalls,234,23.4,3.61,3.87
+Subway Surfers,Bugs and crashes,212,21.2,3.22,3.87
+Subway Surfers,Updates and redesigns,168,16.8,3.66,3.87
+Subway Surfers,"Slow, loading and connectivity",93,9.3,3.58,3.87
+Subway Surfers,Missing or removed features,84,8.4,3.49,3.87
+Subway Surfers,Login and account,38,3.8,3.03,3.87
+Subway Surfers,"Support, money and scams",13,1.3,2.85,3.87
+Subway Surfers,Design and usability,12,1.2,3.67,3.87
+Subway Surfers,Unwanted or forced features,10,1.0,3.7,3.87
+Subway Surfers,"Privacy, spam and safety",6,0.6,4.0,3.87
+Telegram,Bugs and crashes,248,25.0,2.21,2.64
+Telegram,Updates and redesigns,244,24.6,2.38,2.64
+Telegram,"Slow, loading and connectivity",160,16.1,2.56,2.64
+Telegram,Missing or removed features,142,14.3,2.34,2.64
+Telegram,Login and account,130,13.1,1.78,2.64
+Telegram,"Privacy, spam and safety",90,9.1,3.06,2.64
+Telegram,"Support, money and scams",90,9.1,1.9,2.64
+Telegram,Ads and paywalls,63,6.4,2.32,2.64
+Telegram,Design and usability,57,5.7,3.88,2.64
+Telegram,Unwanted or forced features,15,1.5,2.93,2.64
+TikTok,Bugs and crashes,328,33.0,2.3,3.01
+TikTok,Login and account,170,17.1,2.42,3.01
+TikTok,Missing or removed features,159,16.0,2.82,3.01
+TikTok,Updates and redesigns,153,15.4,2.29,3.01
+TikTok,"Slow, loading and connectivity",128,12.9,2.28,3.01
+TikTok,Ads and paywalls,66,6.6,3.21,3.01
+TikTok,"Privacy, spam and safety",60,6.0,2.9,3.01
+TikTok,"Support, money and scams",41,4.1,2.2,3.01
+TikTok,Design and usability,39,3.9,3.08,3.01
+TikTok,Unwanted or forced features,9,0.9,3.0,3.01
+WhatsApp,Updates and redesigns,437,44.0,2.01,2.38
+WhatsApp,Bugs and crashes,274,27.6,2.05,2.38
+WhatsApp,Missing or removed features,273,27.5,2.33,2.38
+WhatsApp,Design and usability,132,13.3,2.05,2.38
+WhatsApp,"Slow, loading and connectivity",111,11.2,2.23,2.38
+WhatsApp,Login and account,51,5.1,1.84,2.38
+WhatsApp,"Privacy, spam and safety",49,4.9,2.43,2.38
+WhatsApp,"Support, money and scams",48,4.8,2.29,2.38
+WhatsApp,Unwanted or forced features,34,3.4,1.29,2.38
+WhatsApp,Ads and paywalls,14,1.4,2.79,2.38
+YouTube,Ads and paywalls,446,44.7,1.7,1.86
+YouTube,Bugs and crashes,353,35.4,1.75,1.86
+YouTube,Updates and redesigns,301,30.2,1.68,1.86
+YouTube,Missing or removed features,232,23.2,1.93,1.86
+YouTube,Design and usability,148,14.8,1.72,1.86
+YouTube,"Slow, loading and connectivity",141,14.1,1.92,1.86
+YouTube,Unwanted or forced features,50,5.0,1.66,1.86
+YouTube,"Privacy, spam and safety",30,3.0,1.47,1.86
+YouTube,Login and account,29,2.9,1.83,1.86
+YouTube,"Support, money and scams",23,2.3,1.74,1.86
+Zoom,Bugs and crashes,232,23.2,1.98,2.7
+Zoom,"Slow, loading and connectivity",167,16.7,2.29,2.7
+Zoom,Updates and redesigns,158,15.8,2.13,2.7
+Zoom,Missing or removed features,130,13.0,2.45,2.7
+Zoom,Login and account,109,10.9,1.95,2.7
+Zoom,Design and usability,72,7.2,2.75,2.7
+Zoom,Ads and paywalls,33,3.3,2.21,2.7
+Zoom,"Support, money and scams",24,2.4,1.46,2.7
+Zoom,Unwanted or forced features,14,1.4,1.79,2.7
+Zoom,"Privacy, spam and safety",9,0.9,1.44,2.7

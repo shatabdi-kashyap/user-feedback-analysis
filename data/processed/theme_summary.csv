@@ -1,0 +1,11 @@
+theme,reviews,share_of_all_%,share_of_negative_%,avg_rating_mentioned,avg_rating_not_mentioned,pct_1_2_star_when_mentioned,median_thumbs_up,rating_gap,rating_drop,star_points_lost
+Bugs and crashes,5493,36.7,40.7,2.18,2.59,63.4,9.0,-0.41,0.41,2252
+Updates and redesigns,3758,25.1,29.7,2.07,2.57,67.7,13.0,-0.5,0.5,1879
+"Slow, loading and connectivity",2644,17.7,18.7,2.29,2.48,60.6,9.0,-0.19,0.19,502
+Login and account,1719,11.5,14.0,2.02,2.5,69.7,5.0,-0.48,0.48,825
+Ads and paywalls,2135,14.3,16.9,2.1,2.5,67.9,14.0,-0.4,0.4,854
+"Support, money and scams",1064,7.1,8.9,1.97,2.48,72.0,3.0,-0.51,0.51,543
+Missing or removed features,2898,19.4,21.7,2.17,2.51,64.2,14.0,-0.34,0.34,985
+"Privacy, spam and safety",599,4.0,4.6,2.16,2.45,66.4,13.0,-0.29,0.29,174
+Design and usability,1109,7.4,8.2,2.26,2.46,63.8,24.0,-0.2,0.2,222
+Unwanted or forced features,566,3.8,5.5,1.64,2.47,82.9,10.0,-0.83,0.83,470
